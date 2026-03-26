@@ -1,6 +1,6 @@
 # Fonepay Dynamic QR — Claude Code Skill
 
-A skill for [Claude Code](https://claude.ai/claude-code) that lets AI agents implement a complete **Fonepay Dynamic QR** payment integration from scratch — backend, frontend, secrets, deployment, and all the gotchas.
+A skill for Claude Code that lets AI agents implement a complete **Fonepay Dynamic QR** payment integration from scratch — backend, frontend, secrets, deployment, and all the gotchas.
 
 ---
 
